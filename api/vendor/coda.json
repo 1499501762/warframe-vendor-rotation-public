@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "kind": "rotation",
+  "generated_at": "2026-12-25T12:29:48Z",
+  "vendor": "coda",
+  "display_name": "Coda",
+  "expiry_id": "coda:1798243200000",
+  "expires_at": "2026-12-26T00:00:00Z",
+  "expires_at_ms": 1798243200000,
+  "expiry": {
+    "id": "coda:1798243200000",
+    "scope": "coda",
+    "expires_at": "2026-12-26T00:00:00Z",
+    "expires_at_ms": 1798243200000,
+    "status": "valid"
+  },
+  "expiry_validation": {
+    "checked_at": "2026-12-25T12:29:48Z",
+    "checked_at_ms": 1798201788944,
+    "is_expired_at_generation": false,
+    "checks": {
+      "expiry_present": true,
+      "all_items_share_expiry": true,
+      "expires_in_future_at_generation": true
+    },
+    "status": "valid"
+  },
+  "item_count": 7,
+  "items": [
+    {
+      "display_name": "Coda Pathocyst",
+      "element": "Heat",
+      "percent": 25.3813,
+      "percent_1dp": 25.4
+    },
+    {
+      "display_name": "Coda Bassocyst",
+      "element": "Toxin",
+      "percent": 31.7242,
+      "percent_1dp": 31.7
+    },
+    {
+      "display_name": "Coda Caustacyst",
+      "element": "Heat",
+      "percent": 25.4427,
+      "percent_1dp": 25.4
+    },
+    {
+      "display_name": "Coda Tysis",
+      "element": "Magnetic",
+      "percent": 36.6566,
+      "percent_1dp": 36.7
+    },
+    {
+      "display_name": "Coda Synapse",
+      "element": "Cold",
+      "percent": 37.0737,
+      "percent_1dp": 37.1
+    },
+    {
+      "display_name": "Coda Bubonico",
+      "element": "Impact",
+      "percent": 56.3507,
+      "percent_1dp": 56.4
+    },
+    {
+      "display_name": "Coda Hirudo",
+      "element": "Toxin",
+      "percent": 30.685,
+      "percent_1dp": 30.7
+    }
+  ]
+}

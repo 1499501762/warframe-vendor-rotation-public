@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index,follow">
+  <title>Warframe Coda / Tenet Rotation</title>
+  <link rel="stylesheet" href="./assets/style.css?v=297ef03ef536">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">WARFRAME · FAN DATA</p>
+        <h1>Coda / Tenet</h1>
+        <p class="lede">Coda 与 Tenet 当前轮换的元素和数值。每张卡片都带过期校验与过期标识符，页面会按浏览器当前时间实时判断是否过期。</p>
+      </div>
+      <div class="hero-meta">
+        <span class="pill" id="global-pill">加载中</span>
+        <span class="hero-note">非官方粉丝项目 · 自动更新</span>
+      </div>
+    </header>
+
+    <section aria-labelledby="vendor-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">CURRENT ROTATION</p>
+          <h2 id="vendor-title">当前轮换</h2>
+        </div>
+        <p class="section-note">元素与数值随轮换更新。</p>
+      </div>
+      <div class="vendor-grid" id="vendor-grid">
+        <div class="panel loading">加载轮换数据…</div>
+      </div>
+    </section>
+
+    <section class="panel endpoints" aria-labelledby="data-title">
+      <div class="panel-head">
+        <div>
+          <p class="kicker">DATA FILES</p>
+          <h2 id="data-title">数据文件</h2>
+        </div>
+      </div>
+      <div class="endpoint-grid">
+        <a href="./api/vendor/coda.json" target="_blank" rel="noreferrer"><code>coda.json</code><span>Coda 当前轮换</span></a>
+        <a href="./api/vendor/tenet.json" target="_blank" rel="noreferrer"><code>tenet.json</code><span>Tenet 当前轮换</span></a>
+      </div>
+      <p class="api-note">过期标识符格式为 <code>&lt;scope&gt;:&lt;expires_at_ms&gt;</code>。客户端应使用 <code>expires_at_ms</code> 或 <code>expiry.expires_at_ms</code> 判断实时有效期。</p>
+    </section>
+
+    <footer>
+      <span>非官方粉丝数据。</span>
+      <span>过期校验与过期标识符随数据提供。</span>
+    </footer>
+  </div>
+  <script src="./assets/app.js?v=297ef03ef536" defer></script>
+</body>
+</html>

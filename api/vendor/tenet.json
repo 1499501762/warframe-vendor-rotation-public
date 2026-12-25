@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "kind": "rotation",
+  "generated_at": "2026-12-25T12:29:48Z",
+  "vendor": "tenet",
+  "display_name": "Tenet",
+  "expiry_id": "tenet:1798502400000",
+  "expires_at": "2026-12-29T00:00:00Z",
+  "expires_at_ms": 1798502400000,
+  "expiry": {
+    "id": "tenet:1798502400000",
+    "scope": "tenet",
+    "expires_at": "2026-12-29T00:00:00Z",
+    "expires_at_ms": 1798502400000,
+    "status": "valid"
+  },
+  "expiry_validation": {
+    "checked_at": "2026-12-25T12:29:48Z",
+    "checked_at_ms": 1798201788946,
+    "is_expired_at_generation": false,
+    "checks": {
+      "expiry_present": true,
+      "all_items_share_expiry": true,
+      "expires_in_future_at_generation": true
+    },
+    "status": "valid"
+  },
+  "item_count": 5,
+  "items": [
+    {
+      "display_name": "Tenet Ferrox",
+      "element": "Heat",
+      "percent": 30.9722,
+      "percent_1dp": 31.0
+    },
+    {
+      "display_name": "Tenet Grigori",
+      "element": "Magnetic",
+      "percent": 39.1436,
+      "percent_1dp": 39.1
+    },
+    {
+      "display_name": "Tenet Livia",
+      "element": "Electricity",
+      "percent": 25.9668,
+      "percent_1dp": 26.0
+    },
+    {
+      "display_name": "Tenet Exec",
+      "element": "Radiation",
+      "percent": 32.6534,
+      "percent_1dp": 32.7
+    },
+    {
+      "display_name": "Tenet Agendus",
+      "element": "Toxin",
+      "percent": 25.001,
+      "percent_1dp": 25.0
+    }
+  ]
+}
