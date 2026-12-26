@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "rotation",
-  "generated_at": "2026-12-25T13:16:47Z",
+  "generated_at": "2026-12-26T04:44:19Z",
   "vendor": "tenet",
   "display_name": "Tenet",
   "expiry_id": "tenet:1798502400000",
@@ -15,8 +15,8 @@
     "status": "valid"
   },
   "expiry_validation": {
-    "checked_at": "2026-12-25T13:16:47Z",
-    "checked_at_ms": 1798204607855,
+    "checked_at": "2026-12-26T04:44:19Z",
+    "checked_at_ms": 1798260259684,
     "is_expired_at_generation": false,
     "checks": {
       "expiry_present": true,

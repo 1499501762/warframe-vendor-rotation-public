@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "kind": "rotation",
-  "generated_at": "2026-12-25T13:16:47Z",
+  "generated_at": "2026-12-26T04:44:19Z",
   "vendor": "coda",
   "display_name": "Coda",
-  "expiry_id": "coda:1798243200000",
-  "expires_at": "2026-12-26T00:00:00Z",
-  "expires_at_ms": 1798243200000,
+  "expiry_id": "coda:1798588800000",
+  "expires_at": "2026-12-30T00:00:00Z",
+  "expires_at_ms": 1798588800000,
   "expiry": {
-    "id": "coda:1798243200000",
+    "id": "coda:1798588800000",
     "scope": "coda",
-    "expires_at": "2026-12-26T00:00:00Z",
-    "expires_at_ms": 1798243200000,
+    "expires_at": "2026-12-30T00:00:00Z",
+    "expires_at_ms": 1798588800000,
     "status": "valid"
   },
   "expiry_validation": {
-    "checked_at": "2026-12-25T13:16:47Z",
-    "checked_at_ms": 1798204607855,
+    "checked_at": "2026-12-26T04:44:19Z",
+    "checked_at_ms": 1798260259683,
     "is_expired_at_generation": false,
     "checks": {
       "expiry_present": true,
@@ -28,46 +28,46 @@
   "item_count": 7,
   "items": [
     {
-      "display_name": "Coda Pathocyst",
+      "display_name": "1999InfSporePistolWeapon",
+      "element": "Radiation",
+      "percent": 39.3392,
+      "percent_1dp": 39.3
+    },
+    {
+      "display_name": "CodaSporothrix",
+      "element": "Radiation",
+      "percent": 25.0635,
+      "percent_1dp": 25.1
+    },
+    {
+      "display_name": "InfLichHammerWeapon",
       "element": "Heat",
-      "percent": 25.3813,
-      "percent_1dp": 25.4
+      "percent": 25.5439,
+      "percent_1dp": 25.5
     },
     {
-      "display_name": "Coda Bassocyst",
-      "element": "Toxin",
-      "percent": 31.7242,
-      "percent_1dp": 31.7
+      "display_name": "CodaHema",
+      "element": "Radiation",
+      "percent": 42.2034,
+      "percent_1dp": 42.2
     },
     {
-      "display_name": "Coda Caustacyst",
-      "element": "Heat",
-      "percent": 25.4427,
-      "percent_1dp": 25.4
-    },
-    {
-      "display_name": "Coda Tysis",
-      "element": "Magnetic",
-      "percent": 36.6566,
-      "percent_1dp": 36.7
-    },
-    {
-      "display_name": "Coda Synapse",
-      "element": "Cold",
-      "percent": 37.0737,
-      "percent_1dp": 37.1
-    },
-    {
-      "display_name": "Coda Bubonico",
+      "display_name": "CodaPox",
       "element": "Impact",
-      "percent": 56.3507,
-      "percent_1dp": 56.4
+      "percent": 25.1826,
+      "percent_1dp": 25.2
     },
     {
-      "display_name": "Coda Hirudo",
-      "element": "Toxin",
-      "percent": 30.685,
-      "percent_1dp": 30.7
+      "display_name": "CodaMire",
+      "element": "Heat",
+      "percent": 25.0593,
+      "percent_1dp": 25.1
+    },
+    {
+      "display_name": "CodaCatabolyst",
+      "element": "Heat",
+      "percent": 26.6562,
+      "percent_1dp": 26.7
     }
   ]
 }
