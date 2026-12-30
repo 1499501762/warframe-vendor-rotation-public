@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "kind": "rotation",
-  "generated_at": "2026-12-26T19:15:56Z",
+  "generated_at": "2026-12-30T09:21:12Z",
   "vendor": "tenet",
   "display_name": "Tenet",
-  "expiry_id": "tenet:1798502400000",
-  "expires_at": "2026-12-29T00:00:00Z",
-  "expires_at_ms": 1798502400000,
+  "expiry_id": "tenet:1798848000000",
+  "expires_at": "2027-01-02T00:00:00Z",
+  "expires_at_ms": 1798848000000,
   "expiry": {
-    "id": "tenet:1798502400000",
+    "id": "tenet:1798848000000",
     "scope": "tenet",
-    "expires_at": "2026-12-29T00:00:00Z",
-    "expires_at_ms": 1798502400000,
+    "expires_at": "2027-01-02T00:00:00Z",
+    "expires_at_ms": 1798848000000,
     "status": "valid"
   },
   "expiry_validation": {
-    "checked_at": "2026-12-26T19:15:56Z",
-    "checked_at_ms": 1798312556134,
+    "checked_at": "2026-12-30T09:21:12Z",
+    "checked_at_ms": 1798622472530,
     "is_expired_at_generation": false,
     "checks": {
       "expiry_present": true,
@@ -29,33 +29,33 @@
   "items": [
     {
       "display_name": "Tenet Ferrox",
-      "element": "Heat",
-      "percent": 30.9722,
-      "percent_1dp": 31.0
+      "element": "Magnetic",
+      "percent": 36.3713,
+      "percent_1dp": 36.4
     },
     {
       "display_name": "Tenet Grigori",
-      "element": "Magnetic",
-      "percent": 39.1436,
-      "percent_1dp": 39.1
+      "element": "Radiation",
+      "percent": 44.8968,
+      "percent_1dp": 44.9
     },
     {
       "display_name": "Tenet Livia",
-      "element": "Electricity",
-      "percent": 25.9668,
-      "percent_1dp": 26.0
+      "element": "Radiation",
+      "percent": 36.4359,
+      "percent_1dp": 36.4
     },
     {
       "display_name": "Tenet Exec",
-      "element": "Radiation",
-      "percent": 32.6534,
-      "percent_1dp": 32.7
+      "element": "Impact",
+      "percent": 30.0639,
+      "percent_1dp": 30.1
     },
     {
       "display_name": "Tenet Agendus",
-      "element": "Toxin",
-      "percent": 25.001,
-      "percent_1dp": 25.0
+      "element": "Impact",
+      "percent": 28.6406,
+      "percent_1dp": 28.6
     }
   ]
 }
