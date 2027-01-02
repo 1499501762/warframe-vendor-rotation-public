@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "rotation",
-  "generated_at": "2026-12-30T09:21:12Z",
+  "generated_at": "2027-01-02T13:31:22Z",
   "vendor": "coda",
   "display_name": "Coda",
   "expiry_id": "coda:1798934400000",
@@ -15,8 +15,8 @@
     "status": "valid"
   },
   "expiry_validation": {
-    "checked_at": "2026-12-30T09:21:12Z",
-    "checked_at_ms": 1798622472529,
+    "checked_at": "2027-01-02T13:31:22Z",
+    "checked_at_ms": 1798896682104,
     "is_expired_at_generation": false,
     "checks": {
       "expiry_present": true,
